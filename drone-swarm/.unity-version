@@ -1,0 +1,16 @@
+# Create a .unity-version file in your project root
+# This helps tools and developers know which Unity version to use
+2022.3.12f1
+
+# Also create a manifest.json documentation file
+{
+  "unity": "2022.3.12f1",
+  "minimumUnityVersion": "2021.3.0f1",
+  "recommendedUnityVersion": "2022.3.12f1",
+  "testedVersions": [
+    "2021.3.15f1",
+    "2022.3.12f1",
+    "2023.1.5f1"
+  ],
+  "notes": "This project uses the Input System package and requires Unity 2021.3 LTS or newer"
+}
